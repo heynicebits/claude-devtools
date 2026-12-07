@@ -35,6 +35,8 @@
     "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm build",
     "fix": "pnpm lint:fix && pnpm format",
     "quality": "pnpm check && pnpm format:check && npx knip",
+    "test:chunks": "vitest run test/main/services/analysis/ChunkBuilder.test.ts",
+    "test:noise": "vitest run test/main/services/parsing/MessageClassifier.test.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
